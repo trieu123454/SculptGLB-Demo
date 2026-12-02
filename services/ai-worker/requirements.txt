@@ -1,0 +1,11 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+redis>=5.2.0
+boto3>=1.35.0
+numpy>=1.26.0
+pillow>=10.4.0
+rembg>=2.0.59
+trimesh>=4.5.0
+scipy>=1.14.0
+torch>=2.4.0

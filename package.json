@@ -1,0 +1,27 @@
+{
+  "name": "sculptglb",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "bun run --cwd apps/web dev",
+    "dev:gateway": "bun run --cwd apps/gateway dev",
+    "dev:orchestrator": "bun run --cwd services/orchestrator dev",
+    "build": "bun run --cwd apps/web build",
+    "lint": "tsc -p packages/shared-types/tsconfig.json --noEmit && tsc -p apps/gateway/tsconfig.json --noEmit && tsc -p services/orchestrator/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
+    "test": "tsx --test services/orchestrator/src/workflows/jobStateMachine.test.ts",
+    "wasm:build": "bun run --cwd packages/wasm-engine build:wasm",
+    "infra:up": "docker compose -f infra/docker-compose.yml up -d",
+    "infra:down": "docker compose -f infra/docker-compose.yml down"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.3"
+  }
+}

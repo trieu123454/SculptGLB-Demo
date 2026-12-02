@@ -1,0 +1,10 @@
+{
+  "name": "@sculpt-glb/wasm-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:wasm": "wasm-pack build --target web --out-dir pkg",
+    "test:rust": "cargo test"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@sculpt-glb/gateway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@sculpt-glb/shared-types": "*",
+    "bullmq": "^6.7.10",
+    "dotenv": "^17.2.3",
+    "hono": "^4.13.23",
+    "ioredis": "^5.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0"
+  }
+}
